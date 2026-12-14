@@ -1,47 +1,24 @@
-# Python
+# Generated figures and event tables
+/figures/
+/results/
+
+# Python environments and caches
+.venv/
+venv/
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
 *.egg-info/
-dist/
+.ipynb_checkpoints/
+.pytest_cache/
 build/
+dist/
 
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IDE
+# Local settings and credentials
+.DS_Store
 .vscode/
 .idea/
 *.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Backup files
-*.bak
-*.bak2
 *~
-
-# Office temporary files
-~$*
-
-# Generated files
-data/treerooted_with_bootstrap.nwk
-data/bootstrap_mapping.log
-
-# Old/temporary data files
-data/networks.pptx
-data/treerooted_nodosanotados_coronavirinae_nombresbien.nwk
-
-# Old figure versions
-figures/007_InDelsCoV_*.png
-figures/networks.pdf
-figures/networks.png
-
-# Final figures (uncomment to commit them)
-# figures/Figure_*.pdf
-# figures/Figure_*.png
+.env
+*.lic
+gurobi.env
