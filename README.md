@@ -2,7 +2,7 @@
 
 Data and scripts for *Recurrent recombination and insertion–deletion events shape the genome-wide evolutionary history of the Coronaviridae family*.
 
-[Luis Daniel González-Vázquez](mailto:luisdaniel.gonzalez@uvigo.es), David Ferreiro, Filipe Pereira and Miguel Arenas
+[Luis Daniel González-Vázquez](mailto:luisdaniel.gonzalez@uvigo.es), David Ferreiro, Filipe Pereira and [Miguel Arenas](mailto:marenas@uvigo.es)
 
 ## Contents
 
